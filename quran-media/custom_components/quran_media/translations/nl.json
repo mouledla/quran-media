@@ -1,0 +1,16 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Quran (MP3Quran)",
+        "description": "Voeg de MP3Quran-bibliotheek toe als mediabron in Home Assistant.",
+        "data": {
+          "language": "Weergavetaal"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Quran Media is al geconfigureerd."
+    }
+  }
+}

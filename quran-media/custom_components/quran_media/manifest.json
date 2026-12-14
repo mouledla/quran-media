@@ -1,0 +1,16 @@
+{
+  "domain": "quran_media",
+  "name": "Quran (MP3Quran)",
+  "version": "0.16.1",
+  "config_flow": true,
+  "documentation": "https://www.mp3quran.net/eng/api",
+  "iot_class": "cloud_polling",
+  "dependencies": [
+    "frontend",
+    "http",
+    "media_source",
+    "panel_custom",
+    "websocket_api"
+  ],
+  "requirements": []
+}
