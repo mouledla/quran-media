@@ -3,7 +3,7 @@
   "name": "Quran (MP3Quran)",
   "version": "0.16.1",
   "config_flow": true,
-  "documentation": "https://www.mp3quran.net/eng/api",
+  "documentation": "https://github.com/mouledla/quran-media",
   "iot_class": "cloud_polling",
   "dependencies": [
     "frontend",
@@ -12,5 +12,9 @@
     "panel_custom",
     "websocket_api"
   ],
-  "requirements": []
+  "requirements": [],
+  "issue_tracker": "https://github.com/mouledla/quran-media/issues",
+  "codeowners": [
+    "@mouledla"
+  ]
 }
